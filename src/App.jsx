@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
-import { CalendarDays, ChevronRight, CircleHelp, DoorOpen, ExternalLink } from 'lucide-react';
+import { CalendarDays, ChevronRight, CircleHelp, ExternalLink } from 'lucide-react';
 import meetingRooms from './data/meetingInfo';
+import dubaiFoundersLogo from './data/dubai-founders-logo.webp';
 import './QuestionsPage.css';
 
 function App() {
@@ -11,7 +12,7 @@ function App() {
     <div className="app-shell">
       <header className="topbar">
         <a className="brand" href="/" aria-label="Meeting room booking home">
-          <span className="brand-mark"><DoorOpen size={19} strokeWidth={2.4} /></span>
+          <img className="brand-logo" src={dubaiFoundersLogo} alt="Dubai Founders logo" />
           <span>Meeting<span>Rooms</span></span>
         </a>
         <div className="topbar-actions">
