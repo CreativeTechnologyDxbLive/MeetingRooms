@@ -1,0 +1,37 @@
+.app-shell { min-height: 100vh; background: radial-gradient(circle at 80% 5%, #edf4ff 0, transparent 34%), #f5f7fb; }
+.topbar { height: 72px; padding: 0 clamp(22px, 6vw, 88px); background: rgba(255,255,255,.86); border-bottom: 1px solid #e8edf4; display: flex; align-items: center; justify-content: space-between; }
+.brand { color: #142238; text-decoration: none; display: flex; align-items: center; gap: 10px; font: 800 18px Manrope, sans-serif; letter-spacing: -.5px; }
+.brand > span:last-child span { color: #2868d8; }
+.brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; color: #fff; background: #2868d8; box-shadow: 0 5px 12px #2868d83b; }
+.topbar-actions { display: flex; align-items: center; gap: 21px; color: #738198; font-size: 13px; }
+.timezone { display: flex; align-items: center; gap: 8px; }
+.status-dot, .live-dot { width: 7px; height: 7px; border-radius: 100%; background: #29b477; display: inline-block; }
+.help-button { border: 0; color: #75839a; background: transparent; padding: 5px; cursor: pointer; }
+.main-content { max-width: 1180px; margin: 0 auto; padding: 65px 28px 44px; }
+.intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 25px; margin-bottom: 38px; }
+.eyebrow { display: flex; align-items: center; gap: 7px; margin: 0 0 14px; color: #2868d8; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 12px; color: #15243b; font: 800 clamp(32px, 4vw, 48px)/1.08 Manrope, sans-serif; letter-spacing: -1.8px; }
+.intro-copy { max-width: 510px; margin-bottom: 0; color: #77849a; font-size: 16px; line-height: 1.6; }
+.date-card { min-width: 145px; padding: 14px 17px; background: #fff; border: 1px solid #e6ebf2; border-radius: 12px; box-shadow: 0 6px 20px #253a5a08; }
+.date-label { display: block; margin-bottom: 4px; color: #8490a2; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+.date-card strong { font-size: 14px; color: #243551; }
+.room-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 22px; }
+.room-tab { min-height: 68px; display: flex; align-items: center; gap: 13px; padding: 12px 16px; border: 1px solid #e1e7f0; border-radius: 12px; color: #58677e; background: rgba(255,255,255,.7); cursor: pointer; text-align: left; transition: .2s ease; }
+.room-tab:hover { border-color: #a9c5f6; transform: translateY(-1px); }
+.room-tab.active { color: #1b4fbc; background: #edf4ff; border-color: #8cb3f4; box-shadow: 0 6px 18px #2868d814; }
+.room-number { width: 31px; height: 31px; display: grid; place-items: center; border-radius: 9px; background: #e9eef6; color: #6a7890; font-weight: 700; font-size: 13px; }
+.active .room-number { color: #fff; background: #2868d8; }
+.tab-arrow { margin-left: auto; opacity: .45; }
+.calendar-card { overflow: hidden; background: #fff; border: 1px solid #e1e7f0; border-radius: 15px; box-shadow: 0 12px 35px #253a5a0a; }
+.calendar-header { min-height: 82px; padding: 18px 23px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e9edf3; }
+.calendar-title-row { display: flex; align-items: center; gap: 9px; }
+.live-dot { width: 8px; height: 8px; box-shadow: 0 0 0 4px #29b4771a; }
+h2 { margin: 0; color: #1c2d47; font: 700 18px Manrope, sans-serif; }
+.calendar-header p { margin: 6px 0 0 17px; color: #8793a5; font-size: 12px; }
+.open-calendar { display: flex; align-items: center; gap: 6px; color: #2868d8; font-size: 12px; font-weight: 600; text-decoration: none; }
+.iframe-wrap { min-height: 600px; background: #fff; }
+.iframe-wrap iframe { display: block; width: 100%; min-height: 600px; border: 0; }
+.empty-state { padding: 60px; color: #8793a5; text-align: center; }
+footer { max-width: 1180px; margin: 0 auto; padding: 0 28px 28px; display: flex; justify-content: space-between; color: #9aa5b5; font-size: 12px; }
+@media (max-width: 680px) { .topbar { height: 64px; padding: 0 18px; } .timezone { display: none; } .main-content { padding: 38px 16px 28px; } .intro { align-items: flex-start; flex-direction: column; margin-bottom: 28px; } .date-card { display: none; } .room-tabs { grid-template-columns: 1fr; gap: 8px; } .room-tab { min-height: 58px; } .calendar-header { align-items: flex-start; flex-direction: column; gap: 13px; padding: 17px; } .iframe-wrap, .iframe-wrap iframe { min-height: 600px; } footer { padding: 0 16px 22px; flex-direction: column; gap: 8px; } }
