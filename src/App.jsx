@@ -13,7 +13,6 @@ function App() {
       <header className="topbar">
         <a className="brand" href="/" aria-label="Meeting room booking home">
           <img className="brand-logo" src={dubaiFoundersLogo} alt="Dubai Founders logo" />
-          <span>Meeting<span>Rooms</span></span>
         </a>
         <div className="topbar-actions">
           <span className="timezone"><span className="status-dot" /> Dubai · GMT+4</span>
