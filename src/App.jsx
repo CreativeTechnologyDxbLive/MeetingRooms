@@ -26,7 +26,7 @@ function App() {
           <div>
             <p className="eyebrow"><CalendarDays size={15} /> Workspace availability</p>
             <h1>Book a meeting room</h1>
-            <p className="intro-copy">Choose a room to view its live calendar and find a time that works for everyone.</p>
+            {/* <p className="intro-copy">Choose a room to view its live calendar and find a time that works for everyone.</p> */}
           </div>
           <div className="date-card">
             <span className="date-label">Today</span>
